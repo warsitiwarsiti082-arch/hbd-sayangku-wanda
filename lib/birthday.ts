@@ -1,0 +1,16 @@
+export const birthday = {
+  name: "Wanda Ulima Alfreda",
+  shortName: "Wanda",
+  date: "23 Desember 2026",
+  // Kode rahasia yang sudah dipilih untuk membuka kejutan.
+  secretKey: "12-12-26",
+  intro: "Ada kejutan kecil yang disiapkan khusus untukmu.",
+};
+
+export const photoList = [
+  "/photos/wanda-1.webp",
+  "/photos/wanda-2.webp",
+  "/photos/wanda-3.webp",
+  "/photos/wanda-4.webp",
+  "/photos/wanda-5.webp",
+];
